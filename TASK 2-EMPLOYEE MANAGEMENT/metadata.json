@@ -1,0 +1,5 @@
+{
+  "name": "Nexus HR - Advanced Employee Management",
+  "description": "A comprehensive HR management platform featuring CRUD operations, real-time analytics, and AI-powered performance insights using Gemini.",
+  "requestFramePermissions": []
+}
